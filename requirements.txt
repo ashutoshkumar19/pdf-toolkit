@@ -1,0 +1,6 @@
+img2pdf==0.6.3
+numpy==2.5.5
+opencv-python==5.1.0.95
+pillow==13.0.0
+pymupdf==1.28.2
+pypdfium2==5.15.2
